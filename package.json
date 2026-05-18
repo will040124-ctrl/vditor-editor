@@ -1,0 +1,63 @@
+{
+  "name": "vditor-editor",
+  "version": "1.0.0",
+  "description": "A Markdown editor built with Vditor",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron . --enable-gpu-rasterization",
+    "build": "electron-builder --win"
+  },
+  "keywords": [
+    "markdown",
+    "editor",
+    "vditor"
+  ],
+  "author": "Will",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "html-docx-js": "^0.3.1",
+    "katex": "^0.16.9",
+    "mammoth": "^1.12.0",
+    "vditor": "^3.11.2"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.vditor.editor",
+    "productName": "Vditor Editor",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!dist",
+      "!example-notes"
+    ],
+    "fileAssociations": [
+      {
+        "ext": "md",
+        "name": "Markdown Document",
+        "description": "Markdown 文档",
+        "role": "Editor"
+      },
+      {
+        "ext": "markdown",
+        "name": "Markdown Document",
+        "description": "Markdown 文档",
+        "role": "Editor"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  }
+}

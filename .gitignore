@@ -1,0 +1,33 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+*.exe
+*.dmg
+*.AppImage
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor
+*.swp
+*.swo
+*~
+
+# Project specific
+*.bak-*
+progress.md
+
+# IDE / Tooling
+.idea/
+.vscode/
+*.sublime-workspace
+.argyph/
+.claude/

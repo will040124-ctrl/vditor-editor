@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Vditor</title>
+  <link rel="stylesheet" href="node_modules/vditor/dist/index.css">
+</head>
+<body>
+  <div id="vditor" style="height: 500px;"></div>
+  <script src="node_modules/vditor/dist/index.min.js"></script>
+  <script>
+    const vditor = new Vditor('vditor', {
+      height: 500,
+      mode: 'sv',
+      after: () => {
+        console.log('Vditor initialized');
+        vditor.setValue('# Hello Vditor\n\nThis is a test.');
+      }
+    });
+  </script>
+</body>
+</html>

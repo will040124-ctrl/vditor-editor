@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b6b"/>
+      <stop offset="17%" style="stop-color:#ff922b"/>
+      <stop offset="33%" style="stop-color:#ffd93d"/>
+      <stop offset="50%" style="stop-color:#6bcb77"/>
+      <stop offset="67%" style="stop-color:#4d96ff"/>
+      <stop offset="83%" style="stop-color:#845ef7"/>
+      <stop offset="100%" style="stop-color:#9b59b6"/>
+    </linearGradient>
+    <linearGradient id="glassBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.97)"/>
+      <stop offset="60%" style="stop-color:rgba(250,250,252,0.90)"/>
+      <stop offset="100%" style="stop-color:rgba(245,245,250,0.95)"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.55)"/>
+      <stop offset="50%" style="stop-color:rgba(255,255,255,0)"/>
+    </linearGradient>
+    <clipPath id="glassClip">
+      <rect x="28" y="28" width="456" height="456" rx="84"/>
+    </clipPath>
+    <filter id="wShadow" x="-10%" y="-5%" width="120%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Rainbow base -->
+  <rect width="512" height="512" rx="112" fill="url(#rainbow)"/>
+
+  <!-- Glass surface -->
+  <rect x="28" y="28" width="456" height="456" rx="84" fill="url(#glassBg)"/>
+
+  <!-- Glass edge highlight -->
+  <rect x="28" y="28" width="456" height="456" rx="84" fill="none"
+        stroke="rgba(255,255,255,0.8)" stroke-width="1"/>
+
+  <!-- Bottom shadow -->
+  <rect x="28" y="28" width="456" height="456" rx="84" fill="none"
+        stroke="rgba(0,0,0,0.05)" stroke-width="2"/>
+
+  <!-- Diagonal light reflection (clipped to glass) -->
+  <g clip-path="url(#glassClip)">
+    <polygon points="28,28 320,28 100,484 28,484" fill="url(#shine)"/>
+  </g>
+
+  <!-- "W" with drop shadow -->
+  <g fill="none" stroke="#1c1c1e" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" filter="url(#wShadow)">
+    <polyline points="148,195 195,330 256,260 317,330 364,195"/>
+  </g>
+</svg>
